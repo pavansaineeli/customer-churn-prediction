@@ -38,4 +38,4 @@ Logistic Regression was nearly as good (CV ROC-AUC 0.845 vs 0.847).
 ## Which customers leave
 ![Churn by contract](chart.png)
  
- 
+ **Live demo:** https://customer-churn-prediction-rfcqwyr7utzyvhe85zx6gw.streamlit.app/
