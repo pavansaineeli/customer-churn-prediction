@@ -8,9 +8,11 @@ from train import load_data
 
 @st.cache_resource
 def load():
+    import os
+    from train import main
+    if not os.path.exists("model.joblib"):
+        main()    # train the model if it isn't there
     return joblib.load("model.joblib"), load_data()[0]
-
-
 model, X = load()
 st.title("Customer Churn Predictor")
 st.caption("Defaults are typical values. Change them to match a customer.")
